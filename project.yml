@@ -1,0 +1,15 @@
+name: CuktechIOS
+options:
+  bundleIdPrefix: com.hung
+targets:
+  CuktechIOS:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources: [Sources]
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: Cuktech
+        UILaunchScreen: {}
+        NSBluetoothAlwaysUsageDescription: Dùng Bluetooth để kết nối với sạc.
